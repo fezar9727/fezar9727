@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=800&height=55&lines=Aprendiz+Full+Stack+MEAN+%7C+Angular+%2B+Node.js+%2B+MongoDB;Java+%2B+Spring+Boot+%7C+React+%7C+API+REST;Estudiante+SENA+%2B+BIT+Full+Stack+Bootcamp)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=900&height=55&lines=Aprendiz+Full+Stack+MEAN+%7C+MongoDB+%2B+Express+%2B+Angular+%2B+Node.js;TypeScript+%7C+JavaScript+%7C+HTML5+%7C+CSS3+%7C+Bootstrap;Java+%2B+Spring+Boot+%7C+React+%7C+PHP+%7C+SQL+%2B+MySQL;API+REST+%7C+JWT+%7C+Git+%2B+GitHub+%7C+Postman;Tecn%C3%B3logo+ADSO+en+el+SENA+%2B+Bootcamp+Full+Stack+en+BIT)](https://git.io/typing-svg)
 
 </div>
 
@@ -154,4 +154,36 @@ SENA
 **Desarrollo de habilidades digitales para la construcción de contenido digital · 40 horas** · `sep 2026`
 SENA
 
-**Generación de códigos de software con
+**Generación de códigos de software con inteligencia artificial · 40 horas** · `oct 2026`
+SENA
+
+---
+
+## 📊 Estadísticas GitHub
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=fezar9727&theme=tokyonight&hide_border=true&locale=es" alt="GitHub Streak"/>
+</div>
+
+---
+
+## 🌐 Contacto
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fernando%20Salazar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-salazar-aprendiz-full-stack-mean/)
+[![Gmail](https://img.shields.io/badge/Gmail-fer48120@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fer48120@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B57%20315%20516%202691-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/573155162691)
+[![GitHub](https://img.shields.io/badge/GitHub-fezar9727-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fezar9727)
+
+</div>
+
+---
+
+<div align="center">
+
+![Visitas](https://komarev.com/ghpvc/?username=fezar9727&label=Visitas+al+perfil&color=58A6FF&style=flat-square)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+
+</div>
